@@ -34,7 +34,7 @@ class MongoUserRepository extends BaseRepository {
         }
 
         //nothing
-        
+        //nothing
         
     };
 }
