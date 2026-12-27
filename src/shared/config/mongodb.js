@@ -72,4 +72,4 @@ class MongoConnection {
 export default new MongoConnection();
 
 
-// mongo
+// mongo db
