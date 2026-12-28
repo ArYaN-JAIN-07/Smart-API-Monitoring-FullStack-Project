@@ -61,7 +61,7 @@ class MongoConnection {
     }
 
     /**
-     * Get the active 
+     * Get the active connection
      * @returns {mongoose.Connection}
      */
     getConnection() {
